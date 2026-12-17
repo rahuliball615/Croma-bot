@@ -4,7 +4,7 @@
       "name": "iPhone 17 Pro 256GB Deep Blue",
       "target_price": 120000,
       "notify_on_stock": true,
-      "price": 127990,
+      "price": 129990,
       "in_stock": false,
       "history": [
         {
@@ -125,11 +125,11 @@
         },
         {
           "date": "2026-12-17",
-          "price": 127990
+          "price": 129990
         }
       ],
       "offers": [],
-      "last_checked": "2026-12-17T14:25:43.876846"
+      "last_checked": "2026-12-17T22:47:58.507792"
     },
     "https://www.croma.com/sony-playstation-5-slim-1tb-ssd-gaming-console-white-/p/305985": {
       "name": "PS5 Slim 1TB Disc Edition",
@@ -260,9 +260,9 @@
         }
       ],
       "offers": [],
-      "last_checked": "2026-12-17T14:25:45.194579"
+      "last_checked": "2026-12-17T22:47:59.394465"
     }
   },
-  "last_run": "2026-12-17T19:11:09.477978",
+  "last_run": "2026-12-17T22:47:57.906232",
   "last_update_id": 0
 }
