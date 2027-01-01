@@ -8,10 +8,6 @@
       "in_stock": false,
       "history": [
         {
-          "date": "2026-12-02",
-          "price": 129990
-        },
-        {
           "date": "2026-12-03",
           "price": 129990
         },
@@ -126,10 +122,14 @@
         {
           "date": "2026-12-31",
           "price": 134900
+        },
+        {
+          "date": "2027-01-01",
+          "price": 134900
         }
       ],
       "offers": [],
-      "last_checked": "2026-12-31T23:03:19.227301"
+      "last_checked": "2027-01-01T03:46:50.793340"
     },
     "https://www.croma.com/sony-playstation-5-slim-1tb-ssd-gaming-console-white-/p/305985": {
       "name": "PS5 Slim 1TB Disc Edition",
@@ -139,10 +139,6 @@
       "in_stock": false,
       "history": [
         {
-          "date": "2026-12-02",
-          "price": 54990
-        },
-        {
           "date": "2026-12-03",
           "price": 54990
         },
@@ -257,12 +253,16 @@
         {
           "date": "2026-12-31",
           "price": 54990
+        },
+        {
+          "date": "2027-01-01",
+          "price": 54990
         }
       ],
       "offers": [],
-      "last_checked": "2026-12-31T23:03:19.548970"
+      "last_checked": "2027-01-01T03:46:51.114491"
     }
   },
-  "last_run": "2026-12-31T23:03:18.544071",
+  "last_run": "2027-01-01T03:46:50.111644",
   "last_update_id": 0
 }
